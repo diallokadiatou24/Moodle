@@ -1,8 +1,8 @@
-"moodledata/cache/" 
-"moodledata/sessions/" 
-"moodledata/temp/" 
-"moodledata/temp/"  "moodledata/trashdir/" 
-"tmp/" 
-"*.log" 
-"apache/logs/" 
-"mysql/data/" 
+moodledata/cache/ 
+moodledata/sessions/ 
+moodledata/temp/ 
+moodledata/trashdir/ 
+tmp/ 
+*.log 
+apache/logs/ 
+mysql/data/ 
