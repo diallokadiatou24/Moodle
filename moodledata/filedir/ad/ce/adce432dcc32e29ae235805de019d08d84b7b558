@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr" xml:lang="fr" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<title>Quiz : Bonnes pratiques | Introduction à la Sécurité Informatique </title>
+<meta name="author" content="Diallo Kadiatou" />
+<link rel="license" type="text/html" href="http://creativecommons.org/licenses/by-sa/4.0/" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<!--[if lt IE 9]><script type="text/javascript" src="exe_html5.js"></script><![endif]-->
+<script type="text/javascript" src="exe_jquery.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<script type="text/javascript" src="SCORM_API_wrapper.js"></script>
+<script type="text/javascript" src="SCOFunctions.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body id="exe-node-5" class="exe-scorm" onunload="unloadPage()"><script type="text/javascript">document.body.className+=" js";jQuery(function(){loadPage()})</script>
+<div id="outer">
+<section id="main">
+<header id="nodeDecoration"><div id="headerContent"><h1 id="nodeTitle">Quiz : Bonnes pratiques</h1></div></header>
+<article class="iDevice_wrapper MultichoiceIdevice em_iDevice em_iDevice_question" id="id5">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Choix Multiple</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<section class="question">
+<form name="multi-choice-form-5_86" action="#" onsubmit="return false" class="activity-form">
+<h1 class="js-sr-av">Question</h1>
+<div id="taquestion5_86" class="block question iDevice_content">
+<p>Quelle est la meilleure pratique pour les mots de passe ?</p>
+</div>
+<section class="iDevice_answers">
+<h1 class="js-sr-av">Réponses</h1>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i5_89" class="sr-av"><a href="#answer-5_89">Option 1</a></label><input type="radio" name="option5_86" id="i5_89" class="exe-radio-option exe-radio-option-0-4-5_86-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-5_89"><div id="taans5_89" class="block iDevice_content">
+<p>Utiliser le même mot de passe partout pour ne pas oublier <br /><br /></p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i5_92" class="sr-av"><a href="#answer-5_92">Option 2</a></label><input type="radio" name="option5_86" id="i5_92" class="exe-radio-option exe-radio-option-1-4-5_86-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-5_92"><div id="taans5_92" class="block iDevice_content">
+<p>Utiliser un gestionnaire de mots de passe avec des mots de passe uniques <br /><br /></p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i5_244" class="sr-av"><a href="#answer-5_244">Option 3</a></label><input type="radio" name="option5_86" id="i5_244" class="exe-radio-option exe-radio-option-2-4-5_86-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-5_244"><div id="taans5_244" class="block iDevice_content">
+<p> Écrire ses mots de passe sur un papier <br /><br /></p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i5_247" class="sr-av"><a href="#answer-5_247">Option 4</a></label><input type="radio" name="option5_86" id="i5_247" class="exe-radio-option exe-radio-option-3-4-5_86-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-5_247"><div id="taans5_247" class="block iDevice_content">
+<p> Utiliser seulement des lettres pour que ce soit simple </p>
+</div>
+</div>
+</section>
+</section>
+<section class="iDevice_feedbacks js-feedback">
+<h1 class="js-sr-av">Echo en retour</h1>
+<section id="sa0b5_86" class="feedback js-hidden">
+<p>Incorrect</p>
+</section>
+<section id="sa1b5_86" class="feedback js-hidden">
+<p>Option correcte</p>
+</section>
+<section id="sa2b5_86" class="feedback js-hidden">
+<p>Incorrect</p>
+</section>
+<section id="sa3b5_86" class="feedback js-hidden">
+<p>Incorrect</p>
+</section>
+</section>
+</form>
+<section class="iDevice_solution feedback js-hidden">
+<h1>Solution</h1>
+<ol>
+<li><a href="#answer-5_89">Incorrect</a><span> (<a href="#sa0b5_86">Echo en retour</a>)</span></li>
+<li><a href="#answer-5_92">Option correcte</a><span> (<a href="#sa1b5_86">Echo en retour</a>)</span></li>
+<li><a href="#answer-5_244">Incorrect</a><span> (<a href="#sa2b5_86">Echo en retour</a>)</span></li>
+<li><a href="#answer-5_247">Incorrect</a><span> (<a href="#sa3b5_86">Echo en retour</a>)</span></li>
+</ol>
+</section>
+</section>
+<section class="question">
+<form name="multi-choice-form-5_95" action="#" onsubmit="return false" class="activity-form">
+<h1 class="js-sr-av">Question</h1>
+<div id="taquestion5_95" class="block question iDevice_content">
+<p>Comment reconnaître un site web sécurisé ?</p>
+</div>
+<section class="iDevice_answers">
+<h1 class="js-sr-av">Réponses</h1>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i5_98" class="sr-av"><a href="#answer-5_98">Option 1</a></label><input type="radio" name="option5_95" id="i5_98" class="exe-radio-option exe-radio-option-0-4-5_95-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-5_98"><div id="taans5_98" class="block iDevice_content">
+<p>Il a de belles couleurs <br /><br /></p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i5_101" class="sr-av"><a href="#answer-5_101">Option 2</a></label><input type="radio" name="option5_95" id="i5_101" class="exe-radio-option exe-radio-option-1-4-5_95-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-5_101"><div id="taans5_101" class="block iDevice_content">
+<p> L'URL commence par HTTPS et affiche un cadenas 🔒 <br /><br /></p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i5_250" class="sr-av"><a href="#answer-5_250">Option 3</a></label><input type="radio" name="option5_95" id="i5_250" class="exe-radio-option exe-radio-option-2-4-5_95-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-5_250"><div id="taans5_250" class="block iDevice_content">
+<p>Il demande peu d'informations personnelles <br /><br /></p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i5_253" class="sr-av"><a href="#answer-5_253">Option 4</a></label><input type="radio" name="option5_95" id="i5_253" class="exe-radio-option exe-radio-option-3-4-5_95-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-5_253"><div id="taans5_253" class="block iDevice_content">
+<p>Il est recommandé sur les réseaux sociaux </p>
+</div>
+</div>
+</section>
+</section>
+<section class="iDevice_feedbacks js-feedback">
+<h1 class="js-sr-av">Echo en retour</h1>
+<section id="sa0b5_95" class="feedback js-hidden">
+<p>Incorrect</p>
+</section>
+<section id="sa1b5_95" class="feedback js-hidden">
+<p>Option correcte</p>
+</section>
+<section id="sa2b5_95" class="feedback js-hidden">
+<p>Incorrect</p>
+</section>
+<section id="sa3b5_95" class="feedback js-hidden">
+<p>Incorrect</p>
+</section>
+</section>
+</form>
+<section class="iDevice_solution feedback js-hidden">
+<h1>Solution</h1>
+<ol>
+<li><a href="#answer-5_98">Incorrect</a><span> (<a href="#sa0b5_95">Echo en retour</a>)</span></li>
+<li><a href="#answer-5_101">Option correcte</a><span> (<a href="#sa1b5_95">Echo en retour</a>)</span></li>
+<li><a href="#answer-5_250">Incorrect</a><span> (<a href="#sa2b5_95">Echo en retour</a>)</span></li>
+<li><a href="#answer-5_253">Incorrect</a><span> (<a href="#sa3b5_95">Echo en retour</a>)</span></li>
+</ol>
+</section>
+</section>
+<section class="question">
+<form name="multi-choice-form-5_256" action="#" onsubmit="return false" class="activity-form">
+<h1 class="js-sr-av">Question</h1>
+<div id="taquestion5_256" class="block question iDevice_content">
+<p>Le mode navigation privée me rend complètement anonyme sur internet.</p>
+</div>
+<section class="iDevice_answers">
+<h1 class="js-sr-av">Réponses</h1>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i5_259" class="sr-av"><a href="#answer-5_259">Option 1</a></label><input type="radio" name="option5_256" id="i5_259" class="exe-radio-option exe-radio-option-0-2-5_256-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-5_259"><div id="taans5_259" class="block iDevice_content">
+<p>Faux</p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i5_262" class="sr-av"><a href="#answer-5_262">Option 2</a></label><input type="radio" name="option5_256" id="i5_262" class="exe-radio-option exe-radio-option-1-2-5_256-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-5_262"><div id="taans5_262" class="block iDevice_content">
+<p>Vrai</p>
+</div>
+</div>
+</section>
+</section>
+<section class="iDevice_feedbacks js-feedback">
+<h1 class="js-sr-av">Echo en retour</h1>
+<section id="sa0b5_256" class="feedback js-hidden">
+<p>Option correcte</p>
+</section>
+<section id="sa1b5_256" class="feedback js-hidden">
+<p>Incorrect</p>
+</section>
+</section>
+</form>
+<section class="iDevice_solution feedback js-hidden">
+<h1>Solution</h1>
+<ol>
+<li><a href="#answer-5_259">Option correcte</a><span> (<a href="#sa0b5_256">Echo en retour</a>)</span></li>
+<li><a href="#answer-5_262">Incorrect</a><span> (<a href="#sa1b5_256">Echo en retour</a>)</span></li>
+</ol>
+</section>
+</section>
+</div>
+</div>
+</div>
+</article>
+</section>
+<div id="packageLicense" class="cc cc-by-sa">
+<p><span>Régi par la licence</span> <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons: Licence d'attribution en partage identique 4.0</a></p>
+</div>
+</div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Créé avec eXeLearning<span> (Nouvelle fenêtre)</span></span></a></p><script type="text/javascript" src="_intef_js.js"></script></body></html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr" xml:lang="fr" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<title>Récapitulatif &amp; Ressources | Introduction à la Sécurité Informatique </title>
+<meta name="author" content="Diallo Kadiatou" />
+<link rel="license" type="text/html" href="http://creativecommons.org/licenses/by-sa/4.0/" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<!--[if lt IE 9]><script type="text/javascript" src="exe_html5.js"></script><![endif]-->
+<script type="text/javascript" src="exe_jquery.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<script type="text/javascript" src="SCORM_API_wrapper.js"></script>
+<script type="text/javascript" src="SCOFunctions.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body id="exe-node-6" class="exe-scorm" onunload="unloadPage()"><script type="text/javascript">document.body.className+=" js";jQuery(function(){loadPage()})</script>
+<div id="outer">
+<section id="main">
+<header id="nodeDecoration"><div id="headerContent"><h1 id="nodeTitle">Récapitulatif &amp; Ressources</h1></div></header>
+<article class="iDevice_wrapper textIdevice" id="id6">
+<div class="iDevice emphasis0" >
+<div id="ta6_133_2" class="block iDevice_content">
+<div class="exe-text"><p>## 🎯 Récapitulatif du cours</p>
+<p><br />### Ce que vous avez appris</p>
+<p><br />✅ **Identifier les menaces courantes :**<br />- Virus, malwares, ransomwares<br />- Phishing et ingénierie sociale<br />- Dangers des Wi-Fi publics</p>
+<p><br />✅ **Sécuriser vos mots de passe :**<br />- Créer des mots de passe forts<br />- Utiliser un gestionnaire de mots de passe<br />- Activer l'authentification à deux facteurs</p>
+<p><br />✅ **Naviguer en sécurité :**<br />- Reconnaître les sites HTTPS<br />- Télécharger depuis des sources fiables<br />- Utiliser un VPN sur les réseaux publics</p>
+<p><br />### 📚 Ressources pour aller plus loin</p>
+<p><br />**Sites officiels :**<br />- ANSSI (Agence nationale de la sécurité des systèmes d'information)<br />- CNIL (Commission nationale de l'informatique et des libertés)</p>
+<p><br />**Outils recommandés :**<br />- **Gestionnaires de mots de passe :** Bitwarden, 1Password<br />- **VPN :** ProtonVPN, NordVPN<br />- **Extensions navigateur :** uBlock Origin, Privacy Badger</p>
+<p><br />**Tests en ligne :**<br />- HaveIBeenPwned.com (vérifier si vos comptes ont été piratés)<br />- Phishing Quiz de Google (s'entraîner à détecter le phishing)</p>
+<p><br />### 🏆 Félicitations !</p>
+<p><br />Vous avez maintenant les bases pour naviguer plus sereinement sur internet. </p>
+<p><br />**Prochaines étapes :**<br />1. Installez un gestionnaire de mots de passe<br />2. Activez le 2FA sur vos comptes importants<br />3. Mettez à jour vos mots de passe faibles</p>
+<p><br />**Rappel :** La sécurité informatique, c'est un processus continu, pas un état final !</p>
+<p><br />---</p>
+<p><br />*Merci d'avoir suivi ce cours. Restez vigilants et naviguez en sécurité ! 🛡️*</p></div>
+</div>
+</div>
+</article>
+</section>
+<div id="packageLicense" class="cc cc-by-sa">
+<p><span>Régi par la licence</span> <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons: Licence d'attribution en partage identique 4.0</a></p>
+</div>
+</div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Créé avec eXeLearning<span> (Nouvelle fenêtre)</span></span></a></p><script type="text/javascript" src="_intef_js.js"></script></body></html>

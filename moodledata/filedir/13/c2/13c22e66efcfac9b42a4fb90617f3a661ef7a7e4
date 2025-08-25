@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr" xml:lang="fr" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<title>Mots de passe et authentification" | Introduction à la Sécurité Informatique </title>
+<meta name="author" content="Diallo Kadiatou" />
+<link rel="license" type="text/html" href="http://creativecommons.org/licenses/by-sa/4.0/" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<!--[if lt IE 9]><script type="text/javascript" src="exe_html5.js"></script><![endif]-->
+<script type="text/javascript" src="exe_jquery.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<script type="text/javascript" src="SCORM_API_wrapper.js"></script>
+<script type="text/javascript" src="SCOFunctions.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body id="exe-node-3" class="exe-scorm" onunload="unloadPage()"><script type="text/javascript">document.body.className+=" js";jQuery(function(){loadPage()})</script>
+<div id="outer">
+<section id="main">
+<header id="nodeDecoration"><div id="headerContent"><h1 id="nodeTitle">Mots de passe et authentification"</h1></div></header>
+<article class="iDevice_wrapper textIdevice" id="id3">
+<div class="iDevice emphasis0" >
+<div id="ta3_130_2" class="block iDevice_content">
+<div class="exe-text"><p>## 🔐 Mots de passe et authentification</p>
+<p><br />### Créer des mots de passe forts</p>
+<p><br />**Règles de base :**<br />- **Minimum 12 caractères** (plus c'est long, mieux c'est)<br />- **Mélanger** : majuscules, minuscules, chiffres, symboles<br />- **Éviter** : dates de naissance, noms, mots du dictionnaire<br />- **Un mot de passe unique par compte**</p>
+<p><br />**Méthode des phrases :**<br />- Exemple : "J'adore manger 3 pizzas le dimanche !"<br />- Devient : "J@m3pld!"<br />- Facile à retenir, difficile à craquer</p>
+<p><br />### Gestionnaires de mots de passe</p>
+<p><br />**Pourquoi les utiliser ?**<br />- Génèrent des mots de passe complexes<br />- Les stockent de façon sécurisée<br />- Remplissage automatique<br />- Un seul mot de passe maître à retenir</p>
+<p><br />**Solutions recommandées :**<br />- **Bitwarden** (gratuit, open source)<br />- **1Password** (payant, très complet)<br />- **KeePass** (gratuit, local)</p>
+<p><br />### Authentification à deux facteurs (2FA)</p>
+<p><br />**Principe :** Something you know + Something you have<br />- Mot de passe + Code SMS/App<br />- **Apps recommandées :** Google Authenticator, Authy<br />- **Activez le 2FA sur :** email, réseaux sociaux, banque</p>
+<p><br />💡 **Astuce pro :** Utilisez des codes de récupération et stockez-les en lieu sûr !</p></div>
+</div>
+</div>
+</article>
+</section>
+<div id="packageLicense" class="cc cc-by-sa">
+<p><span>Régi par la licence</span> <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons: Licence d'attribution en partage identique 4.0</a></p>
+</div>
+</div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Créé avec eXeLearning<span> (Nouvelle fenêtre)</span></span></a></p><script type="text/javascript" src="_intef_js.js"></script></body></html>

@@ -1,0 +1,32 @@
+
+::Q1:: Quel est le protocole utilisé pour sécuriser un site web ? {
+=HTTPS
+~HTTP
+~FTP
+~SMTP
+}
+
+::Q2:: TCP est un protocole de niveau transport. {
+T
+}
+
+::Q3:: Cochez les bases de données relationnelles : {
+=MySQL
+=PostgreSQL
+~MongoDB
+~Redis
+}
+
+::Q4:: Quel langage est utilisé pour styliser une page web ? {
+~HTML
+=CSS
+~PHP
+~JavaScript
+}
+
+::Q5:: Que signifie HTML ? {
+=HyperText Markup Language
+~HighText Machine Language
+~HyperTool Markup Language
+~None of the above
+}
